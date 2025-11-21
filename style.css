@@ -1,0 +1,389 @@
+body {
+    margin: 0;
+    font-family: "Ribeye", serif;
+}
+
+p {
+    font-family: "Montserrat", sans-serif;
+    font-size: 14px;
+}
+
+h3 {
+    font-size: 30px;
+    margin-bottom: 0;
+}
+
+
+header {
+    background-color: #344c36;
+    color: #d9d1c2;
+    position: relative;
+    z-index: 0;
+}
+
+header ul li {
+    display: inline;
+    padding-right: 10px;
+}
+
+header a {
+    text-decoration: none;
+}
+
+nav {
+    padding: 20px 0;
+}
+
+
+
+header .flex {
+    align-items: center;
+}
+
+.hero {
+    padding-top: 50px;
+    padding-bottom: 100px;
+    position: relative;
+    z-index: 1;
+}
+
+.flex {
+    display: flex;
+    /* justify-content: space-between; */
+    /* align-items: center; */
+}
+
+
+.container-header {
+    max-width: 1200px;
+    margin: auto;
+}
+
+.container-header nav {
+    justify-content: space-between;
+}
+
+.big {
+    font-family: "Ribeye", serif;
+    font-size: 80px;
+    text-align: center;
+}
+
+.outlined {
+    -webkit-text-fill-color: transparent;
+    -webkit-text-stroke: 1px;
+    color: #98872f;
+}
+
+.big h1 {
+    margin: 0;
+    line-height: 80%;
+}
+
+.big .title {
+    position: relative;
+    z-index:1;
+}
+
+.btn-primary {
+    background-color: #fdaf14   ;
+    color: black;
+    padding: 6px 15px;
+    border-radius: 10px;
+    font-size: 12px;
+}
+
+.btn-scroll {
+    background-color: #fdaf14   ;
+    color: black;
+    /* padding: 40px 20px; */
+    display: flex;
+    border-radius: 50%;
+    width: 100px;
+    height: 100px;
+    font-size: 12px;
+    justify-content: center;
+    align-items: center;
+
+}
+
+.scroll {
+    text-align: center;
+    position: absolute;
+    bottom: -50px;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+.info {
+    position: absolute;
+    top: 120px;
+    left: 100px;
+}
+
+.info img {
+    position: relative;
+    max-width: 80%;
+    height: 100%;
+    /* -webkit-transform: scaleX(-1);
+    transform: scaleX(-1); */
+}
+
+.info .left p {
+    position: absolute;
+    bottom: 10px;
+    left: -100px;
+}
+
+.info .flex {
+    gap: 150px;
+}
+
+.info .right .contact{
+    background-color: #344c36 ;
+    width: 150px;
+    padding: 50px;
+    text-align: center;
+}
+
+.bg-black {
+    position: absolute;
+    z-index: 0;
+    bottom: -10px;
+    width: 100%;
+    height: 200px;
+    background-color: black;
+}
+
+/* .bg-black img {
+    max-width: 100%;
+    
+} */
+
+
+.container-main {
+    max-width: 1100px;
+    margin: auto;
+}
+
+.profile, .personal-info {
+    background-color: #f7efe2;
+}
+
+.profile {
+    padding: 100px 0;
+}
+
+.profile .flex {
+    gap: 150px;
+}
+
+.profile h2 {
+    font-size: 100px;
+    margin: 0;
+}
+
+
+.profile p {
+    font-family: "Montserrat", sans-serif;
+}
+
+.profile .left a {
+    text-decoration: none;
+    background-color: #fc5e37;
+    padding: 10px 30px;
+    border-radius: 25px;
+    color: white;
+    display: inline-block;
+    margin-top: 25px;
+}
+
+.contact-info {
+    width: 100%;
+    background-color: black;
+    color: white;
+    margin: -10px 0;
+}
+
+.main-info {
+    padding: 5px 100px;
+}
+
+
+.profile .right {
+    position: relative;
+    z-index: 1;
+}
+
+.profile .contact-main {
+    position: absolute;
+    bottom: -150px;
+}
+
+.profile .bdate {
+    position: absolute;
+    top: 30%;
+    left: -100px;
+    z-index: 1;
+}
+
+.profile .nation {
+    position: absolute;
+    top: 60%;
+    right: -100px;
+    z-index: 1;
+}
+
+.profile .bdate p, .profile .nation p{
+    background-color: #fdaf14;
+    padding: 10px 30px;
+    border-radius: 25px;
+    display: inline-block;
+    margin-top: 25px;
+}
+
+.resume {
+    background-color: #344c36;
+    color: white;
+    padding: 50px 0;
+}
+
+.resume .flex {
+    gap: 50px;
+}
+
+.resume .flex-tag {
+    display: flex;
+    gap: 15px;
+}
+
+
+table td {
+    padding: 0 10px;
+    position: relative;
+}
+
+table .year {
+    font-family: "Lilita One", sans-serif;
+    font-size: 30px;
+}
+
+.resume .education {
+    padding: 10px 30px;
+}
+
+.resume .education h3, .tech-skill h3 {
+    color: #fdaf14;
+    font-size: 50px;
+}
+
+.resume .line {
+    background-color: white;
+    width: 1px;
+    height: 50px;
+    position: absolute;
+    left: -496px;
+    top: 70px;
+}
+
+.resume .right {
+    position: relative;
+    /* width: 600px; */
+    height: 650px;
+}
+
+.resume .left {
+    position: relative;
+    /* width: 600px; */
+    height: 500px;
+}
+
+.resume .big {
+    position: absolute;
+    top: -100px;
+}
+
+.resume .experience {
+    background-color: #fdaf14;
+    color: black;
+    padding: 10px 30px;
+}
+
+.resume .experience h3 {
+    font-size: 50px;
+    margin: 0;
+}
+
+table {
+    width: 100%;
+}
+
+.resume .tag {
+    background-color: #000000;
+    padding: 10px 30px;
+    border-radius: 25px;
+    display: inline-block;
+    margin-top: 25px 10px;
+    color: white;
+    margin: 10px 0;
+}
+
+
+.resume .tech-skill {
+    margin: 220px 0;
+    position: relative;
+    z-index: 1;
+}
+
+.resume .tech-skill h4 {
+    font-size: 25px;
+}
+
+.code .flex p {
+    margin: 5px;
+}
+
+.personal {
+    padding: 10px 30px;
+}
+
+.personal .left {
+    margin-top: 200px;
+}
+
+.personal h3 {
+    font-size: 50px;
+    color: black;
+}
+
+.personal .flex {
+    gap: 100px;
+}
+
+
+.personal .line {
+    background-color: black;
+    width: 1px;
+    height: 50px;
+    position: absolute;
+    left: -480px;
+    bottom: -22px;
+}
+
+.flex-lang {
+    display: flex;
+    gap: 25px;
+    align-items: center;
+}
+
+.lang h4 {
+    font-size: 25px;
+    margin-bottom: 0;
+}
+
+.flex-hobby {
+    margin-top:10px;
+    display: flex;
+    gap: 25px;
+    justify-content: center;
+}
